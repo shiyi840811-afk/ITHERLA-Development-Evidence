@@ -8,10 +8,11 @@ Latest privately retained source commit recorded in this ledger: [`b9160aa5587a2
 
 ## What ITHERLA Is
 
-ITHERLA is a local-first AI companion for everyday life, designed to carry conversation and collaboration forward.
+ITHERLA is a local-first AI companion for everyday life, designed to let you keep talking and working with the same Agent in the same chat even when you switch models.
 
 The same Agent is intended to retain its identity, governed memory, skills, and collaboration
-context across replaceable local, cloud, and hybrid models. Everyday conversation, learning,
+context across replaceable local, cloud, and hybrid models. Switching models does not grant access
+to other chats. Everyday conversation, learning,
 creative work, and play illustrate the product direction rather than a list of shipped features.
 Game validation remains planned; any game interaction depends on applicable rules, verified
 capabilities, and user authorization.

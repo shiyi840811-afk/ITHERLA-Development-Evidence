@@ -22,9 +22,9 @@ The progress pages track product direction, maturity, and dated milestones. The 
 
 ## Product Direction｜產品方向
 
-ITHERLA is designed to carry conversation and collaboration forward across sessions and replaceable local, cloud, and hybrid models. The Agent's identity and governed memory do not belong to any one model, and familiarity does not grant authority to act. Everyday conversation, learning, creative work, and play are possible use cases. Games remain a planned validation scenario; any game interaction depends on user authorization, applicable game and platform rules, and verified capabilities.
+ITHERLA is designed so you can keep talking and working with the same Agent in the same chat, even when you switch between local, cloud, and hybrid model configurations. The Agent's identity and governed memory do not belong to any one model, and changing models does not grant access to other chats or permission to act. Everyday conversation, learning, creative work, and play are possible use cases. Games remain a planned validation scenario; any game interaction depends on user authorization, applicable game and platform rules, and verified capabilities.
 
-ITHERLA 希望讓對話與協作跨會話延續。即使切換本地、雲端或混合模式的模型引擎，同一位 Agent 的身分與受治理記憶也不必從零開始，但熟悉不等於取得操作權。日常對話、學習、創作和遊戲都是可能的使用場景。遊戲仍照原計畫驗收，任何實際遊戲互動都取決於使用者授權、適用的遊戲與平台規則，以及已驗證的能力。
+ITHERLA 的設計目標是讓你即使更換本地、雲端或混合模式的模型引擎，也能在原本的聊天室和同一位 Agent 延續對話與協作。Agent 的身分與受治理記憶不綁定於單一模型；換模型也不會新增讀取其他聊天室或執行操作的權限。日常對話、學習、創作和遊戲都是可能的使用場景。遊戲仍照原計畫驗收，任何實際遊戲互動都取決於使用者授權、適用的遊戲與平台規則，以及已驗證的能力。
 
 ## Current Maturity｜目前開發狀態
 
