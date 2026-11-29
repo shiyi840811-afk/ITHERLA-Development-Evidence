@@ -1,12 +1,14 @@
 # ITHERLA Public Technical Concepts
 
-Updated: 2026-11-25 · [繁體中文](TECHNICAL_CONCEPTS.zh-TW.md) · [Product and progress](https://github.com/shiyi840811-afk/ITHERLA-Development-Evidence/blob/main/docs/PRODUCT_PROGRESS.en.md)
+Updated: 2026-11-29 · [繁體中文](TECHNICAL_CONCEPTS.zh-TW.md) · [Product and progress](https://github.com/shiyi840811-afk/ITHERLA-Development-Evidence/blob/main/docs/PRODUCT_PROGRESS.en.md)
 
 This page describes design directions without publishing source code, internal contracts, algorithms, or restricted data. See the progress page for current maturity.
 
-ITHERLA aims to be an Agent that can play alongside you within the boundaries you set. Changing the model should not mean changing your teammate. Remembering how you played together does not grant permission to keep playing on your behalf.
+ITHERLA aims to be a local-first AI companion that carries conversation and collaboration forward within the boundaries you set. Changing the model should not mean starting over with a different Agent. Remembering past collaboration does not grant permission to act on your behalf.
 
 ## Conceptual architecture
+
+The diagram uses a game as one planned validation scenario, not as the scope of the product.
 
 ```text
 Game Screen / Audio / Action Feedback

@@ -1,13 +1,15 @@
 # ITHERLA 公開技術概念
 
-更新日期：2026-11-25 · [English](TECHNICAL_CONCEPTS.en.md) · [產品與進度](https://github.com/shiyi840811-afk/ITHERLA-Development-Evidence/blob/main/docs/PRODUCT_PROGRESS.zh-TW.md)
+更新日期：2026-11-29 · [English](TECHNICAL_CONCEPTS.en.md) · [產品與進度](https://github.com/shiyi840811-afk/ITHERLA-Development-Evidence/blob/main/docs/PRODUCT_PROGRESS.zh-TW.md)
 
 本頁說明設計方向，不公開原始碼、內部契約、演算法或受限資料。各項成熟度以進度頁為準。
 
-ITHERLA 想做的是一個能在你允許的範圍內一起玩的 Agent。換模型，不必換搭檔；
-記得怎麼一起玩，也不代表 Agent 有權繼續操作。
+ITHERLA 想做的是一位本地優先的生活數位夥伴，在你設定的邊界內延續對話與協作。換模型，
+不必換搭檔；記得過去怎麼合作，也不代表 Agent 有權替你操作。
 
 ## 概念架構
+
+下圖用遊戲做為其中一個規劃中的驗收示例，不代表整個產品只適用於遊戲。
 
 ```text
 Game Screen / Audio / Action Feedback

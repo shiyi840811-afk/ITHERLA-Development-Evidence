@@ -1,10 +1,10 @@
 # ITHERLA Development Evidence｜開發證據
 
-Public development-evidence ledger for ITHERLA, a player-facing AI Agent product under active development.
+Public development-evidence ledger for ITHERLA, a local-first AI companion for everyday life under active development.
 
 This repository publishes high-level product and technical concepts, milestone summaries, and cryptographic identifiers. It does not contain source code, private datasets, credentials, executable packages, proprietary algorithms, or complete architecture details.
 
-這裡是 ITHERLA 的公開開發證據庫。ITHERLA 是一款開發中的玩家用 AI Agent 產品。
+這裡是 ITHERLA 伊瑟拉的公開開發證據庫。ITHERLA 是一款開發中的、本地優先的生活數位夥伴。
 
 本庫公開產品與技術概念、里程碑摘要及雜湊識別碼，不包含原始碼、私人資料集、憑證、可執行安裝包、專有演算法或完整架構細節。
 
@@ -22,15 +22,15 @@ The progress pages track product direction, maturity, and dated milestones. The 
 
 ## Product Direction｜產品方向
 
-ITHERLA is intended to let an authorized AI Agent observe and participate in supported games while preserving identity and governed memory across replaceable local, cloud, and hybrid model engines. Models do not own memory, authorization, or tool authority. Game actions must remain inside product-specific capability, consent, platform, anti-cheat, privacy, and safety boundaries.
+ITHERLA is designed to carry conversation and collaboration forward across sessions and replaceable local, cloud, and hybrid models. The Agent's identity and governed memory do not belong to any one model, and familiarity does not grant authority to act. Everyday conversation, learning, creative work, and play are possible use cases. Games remain a planned validation scenario; any game interaction depends on user authorization, applicable game and platform rules, and verified capabilities.
 
-ITHERLA 的目標是讓經使用者授權的 AI Agent 觀察並參與支援的遊戲。即使切換本地、雲端或混合模式的模型引擎，同一 Agent 的身分與受治理記憶仍可延續。模型本身不持有記憶、授權或工具操作權；遊戲操作必須遵守產品能力範圍、使用者同意、平台規範、反作弊、隱私與安全限制。
+ITHERLA 希望讓對話與協作跨會話延續。即使切換本地、雲端或混合模式的模型引擎，同一位 Agent 的身分與受治理記憶也不必從零開始，但熟悉不等於取得操作權。日常對話、學習、創作和遊戲都是可能的使用場景。遊戲仍照原計畫驗收，任何實際遊戲互動都取決於使用者授權、適用的遊戲與平台規則，以及已驗證的能力。
 
 ## Current Maturity｜目前開發狀態
 
 ITHERLA now has a local Windows desktop UI prototype alongside its isolated cognitive-core prototype. The desktop work focuses on chatting while keeping messages and local previews open in a separate pane or window. Real model integration, game control, and public release are not enabled in this prototype.
 
-除了隔離的認知核心原型，ITHERLA 現在也有本機 Windows 桌面介面原型。這輪重點是讓玩家能邊聊天、邊在側邊或獨立視窗查看訊息和本機預覽。此原型尚未接上真實模型或遊戲控制，也未公開發行。
+除了隔離的認知核心原型，ITHERLA 現在也有本機 Windows 桌面介面原型。桌面原型可邊聊天、邊在側邊或獨立視窗查看訊息和本機預覽。此原型尚未接上真實模型或遊戲控制，也未公開發行。
 
 ## Evidence Method｜開發證據如何留存
 

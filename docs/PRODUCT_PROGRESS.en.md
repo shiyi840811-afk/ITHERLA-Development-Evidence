@@ -1,6 +1,6 @@
 # ITHERLA Product Concept and Development Progress
 
-Updated: 2026-11-27
+Updated: 2026-11-29
 Current phase: cognitive-core integration
 Latest privately retained source commit recorded in this ledger: [`b9160aa5587a21166731effecc6315888a29e31c`](../evidence/2026-11-27_171555_b9160aa5587a.md)
 
@@ -8,12 +8,13 @@ Latest privately retained source commit recorded in this ledger: [`b9160aa5587a2
 
 ## What ITHERLA Is
 
-ITHERLA is a player-centered, local-first game AI Agent system with replaceable model engines.
+ITHERLA is a local-first AI companion for everyday life, designed to carry conversation and collaboration forward.
 
-Its goal is not to build another game chatbot. It is intended to let the same Agent preserve
-identity, governed memory, skills, and collaboration context across local, cloud, and hybrid
-models, then safely observe, communicate, and participate in supported games under explicit
-user authorization.
+The same Agent is intended to retain its identity, governed memory, skills, and collaboration
+context across replaceable local, cloud, and hybrid models. Everyday conversation, learning,
+creative work, and play illustrate the product direction rather than a list of shipped features.
+Game validation remains planned; any game interaction depends on applicable rules, verified
+capabilities, and user authorization.
 
 Models are replaceable reasoning engines. They do not own the Agent's memory, identity, or tool
 authority. The user retains the ability to start, pause, correct, revoke, and stop Agent activity.
@@ -137,9 +138,9 @@ Within the ITHERLA concept:
   with one provider.
 - Collaboration supports correction in both directions instead of training users to accept every
   AI conclusion.
-- Games provide the first product setting because interest, cooperation, and low-pressure
-  experimentation can be a healthier introduction to AI than requiring everyone to become a
-  prompt engineer.
+- Play is one way to introduce AI through interest, cooperation, and low-pressure experimentation
+  without requiring everyone to become a prompt engineer. It is a validation scenario, not the
+  product's only intended use.
 
 We believe the more sustainable response to AI-driven change is not to frame humans and AI only
 as replacements for one another. It is to help more people combine their judgment and experience
@@ -159,7 +160,7 @@ carry learned capabilities into the next stage of life and work.
 | Memory and skill lifecycle | Planned / not implemented | Consolidation, recall, skill extraction, fair capacity, backup, and portability |
 | Rights and provenance governance | Planned / not implemented | Separate treatment for reading, abstraction, private experiments, adaptation, commercial use, and redistribution |
 | Real models and managed runtime | Blocked by prerequisites | Local, cloud, hybrid, and managed-runtime compatibility and degradation will be qualified |
-| Player desktop interface | Local Windows prototype | Open message excerpts or local previews alongside chat, and detach or dock tabs. Live Agent integration, voice, and game control are not connected |
+| Desktop interface | Local Windows prototype | Open message excerpts or local previews alongside chat, and detach or dock tabs. Live Agent integration, voice, and game control are not connected |
 | Game adapters and control | Not enabled | Deterministic harnesses and simulated games come before legally supported real-game scenarios |
 | Public testing and commercial release | Not started | Installation, update, rollback, licensing, privacy, compatibility, security, and long-duration validation remain required |
 
@@ -211,6 +212,7 @@ from guesswork; verifiable earlier milestones remain represented by Git and evid
   with written game and work-chat examples distinguishing context interpretation from action eligibility. Documentation update only.
 - **2026-11-25**: Expanded [memory, skills, and authority](TECHNICAL_CONCEPTS.en.md#memory-skills-and-authority), explaining how experience guides new observations, how procedures can be shared, and how risk shapes checking and action. Documentation update only.
 - **2026-11-27**: Updated the Windows desktop UI prototype. Players can keep message excerpts, images, and text beside the conversation, or detach a tab into its own window and dock it again. Chat history now shows date markers. This update validates desktop interactions, not live model integration or game control.
+- **2026-11-29**: Clarified the public positioning as a local-first AI companion for everyday life. Games remain a planned validation scenario. Documentation update only; no new capabilities or changes to the validation plan.
 
 ## Maturity Notice
 
