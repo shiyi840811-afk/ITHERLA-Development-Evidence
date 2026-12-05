@@ -32,13 +32,17 @@ ITHERLA now has a local Windows desktop UI prototype alongside its isolated cogn
 
 除了隔離的認知核心原型，ITHERLA 現在也有本機 Windows 桌面介面原型。桌面原型可邊聊天、邊在側邊或獨立視窗查看訊息和本機預覽。此原型尚未接上真實模型或遊戲控制，也未公開發行。
 
+Latest checkpoint (2026-12-05): governed memory review now defers during busy or uncertain system activity in isolated tests. Production wiring is still in progress. [Checkpoint hashes](evidence/2026-12-05_172536_d783f664d17d.md).
+
+最新節點（2026-12-05）：已在隔離測試驗證，系統忙碌或活動狀態未明時會延後記憶覆核。正式接線仍在進行。[節點雜湊](evidence/2026-12-05_172536_d783f664d17d.md)。
+
 ## Evidence Method｜開發證據如何留存
 
-Each milestone record binds a privately retained complete Git bundle, tracked-source snapshot, validation output, Git HEAD and tree identifiers, and SHA-256 manifest. The private artifacts stay on the development machine and are not uploaded to this ledger.
+Checkpoint records publish Git commit and tree identifiers. Where separately archived, Git bundles, tracked-source snapshots, validation output, and SHA-256 manifests remain private and are not uploaded to this ledger.
 
 These records support development continuity and later comparison. They do not independently prove authorship, originality, legal compliance, product safety, commercial readiness, or an immutable trusted timestamp.
 
-每筆里程碑紀錄都對應一份私下保留的完整 Git 備份、受 Git 追蹤的原始碼快照、驗證輸出、Git HEAD 與檔案樹識別碼，以及 SHA-256 清單。這些非公開資料留在開發機，不上傳到本證據庫。
+節點紀錄公開 Git 提交與檔案樹識別碼。另行封存的 Git 備份、原始碼快照、驗證輸出與 SHA-256 清單均為私人資料，不上傳到本證據庫。
 
 這些紀錄便於延續開發與日後比對，不能單獨證明作者身分、原創性、法規遵循、產品安全、商用就緒程度，也不等於不可篡改的可信時間戳。
 

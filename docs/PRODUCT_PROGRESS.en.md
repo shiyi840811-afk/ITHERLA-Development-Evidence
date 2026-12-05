@@ -1,8 +1,8 @@
 # ITHERLA Product Concept and Development Progress
 
-Updated: 2026-11-29
+Updated: 2026-12-05
 Current phase: cognitive-core integration
-Latest privately retained source commit recorded in this ledger: [`b9160aa5587a21166731effecc6315888a29e31c`](../evidence/2026-11-27_171555_b9160aa5587a.md)
+Latest privately retained source commit recorded in this ledger: [`d783f664d17dc19cef727830bc642ce02c8c8685`](../evidence/2026-12-05_172536_d783f664d17d.md)
 
 [Traditional Chinese version](PRODUCT_PROGRESS.zh-TW.md)
 
@@ -157,7 +157,7 @@ carry learned capabilities into the next stage of life and work.
 | Stage | Status | Public summary |
 | --- | --- | --- |
 | Cognitive-core baseline | Isolated validation complete | Domain-neutral context, fact, memory, affect, reasoning, and governance contracts exist; this does not mean the product Runtime is complete |
-| Core integration path | In progress | Building one verifiable read/write path so components cannot bypass governance independently |
+| Core integration path | In progress | Governed memory review now defers when the system is busy or its activity state is uncertain, as verified in isolation. Product integration is still in progress |
 | Multimodal perception and context separation | Isolated data foundation complete | Authority-free source, event, context-revision, and action-feedback foundations exist; real perception and product wiring are not enabled |
 | Memory and skill lifecycle | Planned / not implemented | Consolidation, recall, skill extraction, fair capacity, backup, and portability |
 | Rights and provenance governance | Planned / not implemented | Separate treatment for reading, abstraction, private experiments, adaptation, commercial use, and redistribution |
@@ -215,6 +215,8 @@ from guesswork; verifiable earlier milestones remain represented by Git and evid
 - **2026-11-25**: Expanded [memory, skills, and authority](TECHNICAL_CONCEPTS.en.md#memory-skills-and-authority), explaining how experience guides new observations, how procedures can be shared, and how risk shapes checking and action. Documentation update only.
 - **2026-11-27**: Updated the Windows desktop UI prototype. Players can keep message excerpts, images, and text beside the conversation, or detach a tab into its own window and dock it again. Chat history now shows date markers. This update validates desktop interactions, not live model integration or game control.
 - **2026-11-29**: Clarified the public positioning as a local-first AI companion for everyday life. Games remain a planned validation scenario. Documentation update only; no new capabilities or changes to the validation plan.
+
+- **2026-12-05**: Verified in isolation that memory review defers when the system is busy or when current activity cannot be confirmed. The regression suite passed **705 tests and 155 subtests**. Live activity sources, production candidate selection, and end-to-end delivery remain unconnected. This is not a product acceptance milestone.
 
 ## Maturity Notice
 
