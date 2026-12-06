@@ -158,7 +158,7 @@ carry learned capabilities into the next stage of life and work.
 | --- | --- | --- |
 | Cognitive-core baseline | Isolated validation complete | Domain-neutral context, fact, memory, affect, reasoning, and governance contracts exist; this does not mean the product Runtime is complete |
 | Core integration path | In progress | Governed memory review now defers when the system is busy or its activity state is uncertain, as verified in isolation. Product integration is still in progress |
-| Multimodal perception and context separation | Isolated data foundation complete | Source, event, context-revision, and action-feedback records can inform context and fact-checking without settling facts on their own. They do not grant permission to act. Operations are authorized separately based on risk and scope. Live perception is not yet integrated into the product. |
+| Multimodal perception and context separation | Isolated data foundation complete | Source, event, context-revision, and action-feedback records support judgments based on the best available evidence. New evidence can change those judgments. If the next step is still covered by valid authorization and its prerequisites are met, the system checks this in the background and continues without asking again. Live perception is not yet integrated into the product. |
 | Memory and skill lifecycle | Planned / not implemented | Consolidation, recall, skill extraction, fair capacity, backup, and portability |
 | Rights and provenance governance | Planned / not implemented | Separate treatment for reading, abstraction, private experiments, adaptation, commercial use, and redistribution |
 | Real models and managed runtime | Blocked by prerequisites | Local, cloud, hybrid, and managed-runtime compatibility and degradation will be qualified |
@@ -197,7 +197,8 @@ from guesswork; verifiable earlier milestones remain represented by Git and evid
   collaborative teams.
 - **2026-11-18 17:42:11 UTC+08:00**: Added an isolated multimodal-perception and context-separation
   data foundation. Sources, events, context revisions, and action feedback can inform context and
-  fact-checking, but do not settle facts on their own or grant permission to act. Perception, safety,
+  fact-checking. The design uses evidence to make and revise decisions without expanding authorization
+  or asking again when the next step remains covered. Perception, safety,
   affect, facts, memory, skills, source archives, and media retain
   separate write domains. This checkpoint passed `544` isolated tests; it does not claim real
   perception models, cross-store recall, game control, or a completed product Runtime.
