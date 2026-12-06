@@ -1,8 +1,8 @@
 # ITHERLA Product Concept and Development Progress
 
-Updated: 2026-12-05
+Updated: 2026-12-07
 Current phase: cognitive-core integration
-Latest privately retained source commit recorded in this ledger: [`d783f664d17dc19cef727830bc642ce02c8c8685`](../evidence/2026-12-05_172536_d783f664d17d.md)
+Latest privately retained source commit recorded in this ledger: [`b3b811b542f9331be869cb4beda773aafd67a485`](../evidence/2026-12-07_020629_b3b811b542f9.md)
 
 [Traditional Chinese version](PRODUCT_PROGRESS.zh-TW.md)
 
@@ -217,6 +217,8 @@ from guesswork; verifiable earlier milestones remain represented by Git and evid
 - **2026-11-29**: Clarified the public positioning as a local-first AI companion for everyday life. Games remain a planned validation scenario. Documentation update only; no new capabilities or changes to the validation plan.
 
 - **2026-12-05**: Verified in isolation that memory review defers when the system is busy or when current activity cannot be confirmed. The regression suite passed **705 tests and 155 subtests**. Live activity sources, production candidate selection, and end-to-end delivery remain unconnected. This is not a product acceptance milestone.
+
+- **2026-12-07**: Verified in isolated testing that permission to preview an item cannot be reused to permanently delete it. Live desktop execution has not been validated.
 
 ## Maturity Notice
 

@@ -20,6 +20,8 @@ The progress pages track product direction, maturity, and dated milestones. The 
 
 進度頁記錄產品方向、開發成熟度與各里程碑日期；技術概念頁解釋設計取捨，不公開實作細節。
 
+- [Bidirectional Feedback and Continuous Improvement｜雙向回饋與持續改進](docs/BIDIRECTIONAL_FEEDBACK.md)
+
 ## Product Direction｜產品方向
 
 ITHERLA is designed so you can keep talking and working with the same Agent in the same chat, even when you switch between local, cloud, and hybrid model configurations. You can still open, review, and continue the chats you already use; switching models does not change existing data access. Actions remain subject to the usual authorization checks. The Agent's identity and governed memory do not belong to any one model. Everyday conversation, learning, creative work, and play are possible use cases. Games remain a planned validation scenario; any game interaction depends on user authorization, applicable game and platform rules, and verified capabilities.
@@ -32,9 +34,9 @@ ITHERLA now has a local Windows desktop UI prototype alongside its isolated cogn
 
 除了隔離的認知核心原型，ITHERLA 現在也有本機 Windows 桌面介面原型。桌面原型可邊聊天、邊在側邊或獨立視窗查看訊息和本機預覽。此原型尚未接上真實模型或遊戲控制，也未公開發行。
 
-Latest checkpoint (2026-12-05): governed memory review now defers during busy or uncertain system activity in isolated tests. Production wiring is still in progress. [Checkpoint hashes](evidence/2026-12-05_172536_d783f664d17d.md).
+Latest checkpoint (2026-12-07): Verified in isolated testing that permission to preview an item cannot be reused to permanently delete it. Live desktop execution has not been validated. [Checkpoint hashes](evidence/2026-12-07_020629_b3b811b542f9.md).
 
-最新節點（2026-12-05）：已在隔離測試驗證，系統忙碌或活動狀態未明時會延後記憶覆核。正式接線仍在進行。[節點雜湊](evidence/2026-12-05_172536_d783f664d17d.md)。
+最新節點（2026-12-07）：已在隔離測試確認，預覽的授權不能用來永久刪除；正式桌面操作尚未驗收。[節點雜湊](evidence/2026-12-07_020629_b3b811b542f9.md)。
 
 ## Evidence Method｜開發證據如何留存
 
