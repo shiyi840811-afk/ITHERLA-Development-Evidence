@@ -172,6 +172,8 @@ See [Public Technical Concepts](TECHNICAL_CONCEPTS.en.md) for multimodal percept
 local-first inference, memory and skill boundaries, and age-context updates within the same chat.
 This page tracks product direction, maturity, and dated progress.
 
+For a concrete example, read [Bidirectional Feedback and Continuous Improvement](BIDIRECTIONAL_FEEDBACK.md). It shows how user corrections and real-world results can change what an Agent does next without expanding its permissions.
+
 ## Next Steps
 
 - Complete the formal memory-write and capability-entry integration path.
