@@ -1,8 +1,8 @@
 # ITHERLA Product Concept and Development Progress
 
-Updated: 2026-12-07
+Updated: 2026-12-12
 Current phase: cognitive-core integration
-Latest privately retained source commit recorded in this ledger: [`b3b811b542f9331be869cb4beda773aafd67a485`](../evidence/2026-12-07_020629_b3b811b542f9.md)
+Latest privately retained source commit recorded in this ledger: [`330c65b94845f14e6b7bf1fb87f2d12f07412393`](../evidence/2026-12-12_330c65b94845.md)
 
 [Traditional Chinese version](PRODUCT_PROGRESS.zh-TW.md)
 
@@ -223,6 +223,8 @@ from guesswork; verifiable earlier milestones remain represented by Git and evid
 - **2026-12-05**: Verified in isolation that memory review defers when the system is busy or when current activity cannot be confirmed. The regression suite passed **705 tests and 155 subtests**. Live activity sources, production candidate selection, and end-to-end delivery remain unconnected. This is not a product acceptance milestone.
 
 - **2026-12-07**: Verified in isolated testing that permission to preview an item cannot be reused to permanently delete it. Live desktop execution has not been validated.
+
+- **2026-12-12**: Tested local inference through the desktop backend with isolated data. The backend can retain the visible reply and keep uncertain context cues separate from observed task state. Automatic replies in the regular chat and end-to-end memory recall have not been enabled or validated. [Evidence checkpoint](../evidence/2026-12-12_330c65b94845.md).
 
 ## Maturity Notice
 

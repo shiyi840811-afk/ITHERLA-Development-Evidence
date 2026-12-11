@@ -30,13 +30,13 @@ ITHERLA 的設計目標是讓你即使更換本地、雲端或混合模式的模
 
 ## Current Maturity｜目前開發狀態
 
-ITHERLA now has a local Windows desktop UI prototype alongside its isolated cognitive-core prototype. The desktop work focuses on chatting while keeping messages and local previews open in a separate pane or window. Real model integration, game control, and public release are not enabled in this prototype.
+ITHERLA has a local Windows desktop UI prototype and an in-development cognitive core. The desktop prototype supports keeping messages and local previews beside the chat or in another window. Local inference has been tested through the desktop backend with isolated data; automatic chat replies, game control, and public release are not enabled.
 
-除了隔離的認知核心原型，ITHERLA 現在也有本機 Windows 桌面介面原型。桌面原型可邊聊天、邊在側邊或獨立視窗查看訊息和本機預覽。此原型尚未接上真實模型或遊戲控制，也未公開發行。
+ITHERLA 目前有本機 Windows 桌面介面原型和開發中的認知核心。桌面原型可邊聊天、邊在側邊或獨立視窗查看訊息和本機預覽。桌面後端已使用隔離資料驗證本地推理；一般聊天室尚未啟用自動回覆，遊戲控制與公開發行也尚未開放。
 
-Latest checkpoint (2026-12-07): Verified in isolated testing that permission to preview an item cannot be reused to permanently delete it. Live desktop execution has not been validated. [Checkpoint hashes](evidence/2026-12-07_020629_b3b811b542f9.md).
+Latest checkpoint (2026-12-12): Tested local inference and visible-reply delivery through the desktop backend with isolated data. End-to-end memory recall is still in development. [Checkpoint hashes](evidence/2026-12-12_330c65b94845.md).
 
-最新節點（2026-12-07）：已在隔離測試確認，預覽的授權不能用來永久刪除；正式桌面操作尚未驗收。[節點雜湊](evidence/2026-12-07_020629_b3b811b542f9.md)。
+最新節點（2026-12-12）：使用隔離資料驗證桌面後端的本地推理與正文交付；端到端記憶召回仍在接線中。[節點雜湊](evidence/2026-12-12_330c65b94845.md)。
 
 ## Evidence Method｜開發證據如何留存
 
