@@ -1,6 +1,6 @@
 # ITHERLA Public Technical Concepts
 
-Updated: 2026-11-29 · [繁體中文](TECHNICAL_CONCEPTS.zh-TW.md) · [Product and progress](https://github.com/shiyi840811-afk/ITHERLA-Development-Evidence/blob/main/docs/PRODUCT_PROGRESS.en.md)
+Updated: 2026-12-12 · [繁體中文](TECHNICAL_CONCEPTS.zh-TW.md) · [Product and progress](https://github.com/shiyi840811-afk/ITHERLA-Development-Evidence/blob/main/docs/PRODUCT_PROGRESS.en.md)
 
 This page describes design directions without publishing source code, internal contracts, algorithms, or restricted data. See the progress page for current maturity.
 
@@ -49,6 +49,16 @@ A system outside the model determines action eligibility based on the player's a
 - **Outside the game:** The game is still open, but you switch to a work chat. The same Send button does not carry over your game authorization. The Agent can help draft a message, but cannot send it under that permission.
 
 CXR helps distinguish the situation. A separate permission check determines whether an action is eligible. These examples describe intended behavior, not live product features.
+
+## How Agents coordinate with you before acting
+
+**In design.** ITHERLA separates three questions: What do you want to achieve (intent recognition)? What may the Agent do (action authorization)? When should it tell you what it plans to do (action coordination)? Correctly anticipating your goal does not mean you assigned the task. Permission alone does not tell the Agent when to act.
+
+Suppose you ask an Agent to organize documents and it needs to switch away from the window you are using. It should give you a heads-up while you still have time to change the order of work. Routine steps you have already agreed on can proceed within scope without repeated prompts. When explicit confirmation is required, neither a notice nor your silence counts as approval.
+
+**Agents cannot pool their permissions.** One Agent may read a private document and another may send messages. That does not authorize them to send a summary to a third party. Whether Agents communicate in natural language or a machine-readable format, the same questions apply: who may receive the data, for what purpose, and with what consequences?
+
+The planned activity panel will show who is doing what, where data goes, and which outcomes are confirmed. An Agent can explain why it acted, but system records must support the reported outcome. A request sent without a confirmed result should appear as pending, not completed. The panel and cross-Agent collaboration still await integration testing.
 
 ## Perception and scene understanding
 
